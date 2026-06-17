@@ -1,0 +1,40 @@
+{
+  "Neha": {
+    "username": "Neha",
+    "email": "nehabohrapi13@gmail.com",
+    "password": "f4123714e269bfc71b68967bb85555178f427bde90cae876e794ef03c4ae2814",
+    "monthly_income": 0,
+    "budget_percent": 70,
+    "limits": {
+      "Food": 0,
+      "Travel": 0,
+      "Shopping": 0,
+      "Bills": 0,
+      "Medical": 0,
+      "Personal": 0,
+      "Education": 0,
+      "Entertainment": 0,
+      "Fuel": 0
+    },
+    "profile_complete": false
+  },
+  "nikita@123": {
+    "username": "nikita@123",
+    "email": "nehabohrapi1@gmail.com",
+    "password": "f4123714e269bfc71b68967bb85555178f427bde90cae876e794ef03c4ae2814",
+    "monthly_income": 0,
+    "budget_percent": 70,
+    "limits": {
+      "Food": 0,
+      "Travel": 0,
+      "Shopping": 0,
+      "Bills": 0,
+      "Medical": 0,
+      "Personal": 0,
+      "Education": 0,
+      "Entertainment": 0,
+      "Fuel": 0
+    },
+    "profile_complete": false
+  }
+}
